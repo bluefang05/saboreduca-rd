@@ -1,0 +1,1487 @@
+[
+  {
+    "id": "receta-1",
+    "titulo": "Sancocho de 7 Carnes Cibaeño",
+    "categoria": "sopas",
+    "categoriaLabel": "Sopas & Platos Fuertes",
+    "tiempoMinutos": 90,
+    "dificultad": "Avanzada",
+    "imagen": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido con Orégano & Ajo Baldom",
+    "descripcion": "El rey indiscutible de las celebraciones dominicanas: costillas de cerdo, res, pollo, chivo, longaniza criolla, tocino y chuleta, cocidos a fuego lento con auyama, plátanos, yuca, yautía, malanga y el toque indispensable del Sazón Ranchero.",
+    "timerDesc": "Hervido lento hasta que los víveres espesen el caldo",
+    "consejo": "No licúes los víveres para espesar; deja que la auyama y la yautía se deshagan lentamente a fuego medio. Añade naranja agria y cilantro ancho 10 minutos antes de apagar.",
+    "ingredientesBase": [
+      {
+        "nombre": "Carnes mixtas en trozos (res, cerdo, pollo, chuleta, longaniza)",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Víveres variados (plátano verde, yuca, auyama, yautía)",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Mazorcas de maíz tierno en ruedas",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Naranja agria criolla (jugo)",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Atado de recao verde (cilantro ancho y cilantrico)",
+        "cantidad": 1,
+        "unidad": "ramillete"
+      }
+    ],
+    "pasos": [
+      "Lava las carnes con jugo de naranja agria y marina durante 30 minutos con Sazón Ranchero Baldom, ajo en pasta y orégano molido.",
+      "En una paila o caldero grande a fuego alto, dora las carnes con una cucharadita de aceite para sellar los jugos.",
+      "Agrega 3 litros de agua caliente y cocina las carnes duras (res, cerdo) primero hasta que comiencen a ablandar.",
+      "Incorpora las carnes más tiernas (pollo, longaniza), las mazorcas de maíz y los víveres troceados en bocados parejos.",
+      "Añade el atado de recao y deja hervir a fuego medio destapado hasta que la auyama y la yautía suelten su almidón creando una sopa untuosa.",
+      "Ajusta con una pizca adicional de Sazón Ranchero, un chorrito de naranja agria y sirve humeante con arroz blanco y aguacate."
+    ]
+  },
+  {
+    "id": "receta-2",
+    "titulo": "Pollo Guisado Criollo con Azúcar Quemada",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 40,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Pasta de Tomate Baldom",
+    "descripcion": "El pilar de 'La Bandera Dominicana' del almuerzo de cada día: pollo sazonado con Ranchero, dorado en caldero con el tono ámbar del azúcar caramelizada y guisado con cebolla roja, ají cubanela y pasta de tomate.",
+    "timerDesc": "Cocción tapada a fuego medio con su propio jugo",
+    "consejo": "Espera que el azúcar tome color avellana espumoso en el aceite caliente antes de tirar el pollo. Si se quema demasiado se amarga, pero si queda clara el pollo no toma el color criollo.",
+    "ingredientesBase": [
+      {
+        "nombre": "Pollo fresco cortado en piezas medianas",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Azúcar morena o blanca para caramelizar",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Cebolla roja cortada en julianas",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Ají cubanela picadito",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Cilantrico picado fresco para terminar",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Marina las piezas de pollo con Sazón Ranchero Líquido Baldom durante al menos 15 minutos.",
+      "Calienta el aceite en un caldero y añade el azúcar en el centro. Cuando se vuelva caramelo espumoso ámbar, echa el pollo con cuidado.",
+      "Remueve constantemente durante 5 minutos para que todas las piezas tomen el color tostado uniforme.",
+      "Tapa y cocina a fuego medio durante 15 minutos en sus propios jugos.",
+      "Disuelve la Pasta de Tomate Baldom en 1/2 taza de agua tibia y agrégala junto a la cebolla roja y el ají cubanela.",
+      "Cocina destapado por 10 minutos hasta que la salsa espese. Decora con cilantrico y sirve con arroz blanco y habichuelas."
+    ]
+  },
+  {
+    "id": "receta-3",
+    "titulo": "Moro de Guandules con Coco al Estilo Samaná",
+    "categoria": "arroces",
+    "categoriaLabel": "Arroces & Moros",
+    "tiempoMinutos": 45,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón en Polvo Baldom & Orégano Molido",
+    "descripcion": "El clásico caribeño dominicano: arroz grano largo cocinado con guandules verdes tiernos, leche de coco espesa, pimientos y el inconfundible sofrito Baldom con orégano de cordillera.",
+    "timerDesc": "Secado de arroz y 20 minutos tapado para el concón",
+    "consejo": "Para lograr un concón dorado y crocante sin quemar el arroz, mantén el fuego muy bajito durante los 20 minutos de reposo tapado y rocía una cucharadita de aceite por los bordes.",
+    "ingredientesBase": [
+      {
+        "nombre": "Arroz blanco dominicano selecto",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Guandules verdes cocidos y escurridos",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Leche de coco cremosa",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Sazón en Polvo Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Ají gustoso y cubanela picados",
+        "cantidad": 3,
+        "unidad": "unidades"
+      }
+    ],
+    "pasos": [
+      "En un caldero calienta dos cucharadas de aceite y sofríe el ajo en pasta Baldom con los ajíes y la pasta de tomate durante 1 minuto.",
+      "Agrega los guandules verdes, el Sazón en Polvo Baldom y el orégano molido, removiendo para impregnar los sabores.",
+      "Vierte la leche de coco y 2 tazas de agua; lleva a hervor vigoroso.",
+      "Lava y añade el arroz, removiendo de vez en cuando hasta que absorba todo el líquido.",
+      "Forma un montículo con el arroz en el centro del caldero, tapa herméticamente y baja el fuego al mínimo.",
+      "Cocina durante 20-25 minutos. Destapa, voltea con un cucharón plano y sirve con su concón crujiente."
+    ]
+  },
+  {
+    "id": "receta-4",
+    "titulo": "Chivo Liniero al Orégano y Ron",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 75,
+    "dificultad": "Avanzada",
+    "imagen": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Orégano Molido Baldom & Sazón Ranchero con Ajo",
+    "descripcion": "Especialidad indiscutible de Montecristi, Dajabón y Mao: chivo alimentado de orégano silvestre, macerado con naranja agria, ajo abundante, ají gustoso y un toque de ron añejo dominicano.",
+    "timerDesc": "Guisado lento tapado hasta que la carne se desprenda del hueso",
+    "consejo": "Lavar el chivo con abundante naranja agria y sal elimina cualquier olor fuerte. El secreto es cocinarlo a fuego lento con poco líquido para que la salsa sea pura concentración de jugos.",
+    "ingredientesBase": [
+      {
+        "nombre": "Carne de chivo en trozos con hueso",
+        "cantidad": 2.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Orégano Molido Baldom (abundante)",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Sazón Ranchero con Ajo Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Naranja agria criolla fresca (jugo)",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ron dominicano dorado o añejo",
+        "cantidad": 0.25,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Ajíes picantes o gustosos criollos",
+        "cantidad": 4,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Cebolla roja picada en cubos",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      }
+    ],
+    "pasos": [
+      "Lava el chivo meticulosamente con jugo de naranja agria y escurre.",
+      "Sazona con abundante Orégano Baldom, Sazón Ranchero con Ajo y los ajíes gustosos machacados. Deja marinar por 2 horas mínimo.",
+      "En un caldero de hierro calienta aceite y dora la carne de chivo hasta sellar profundamente por todos sus lados.",
+      "Agrega el ron para desglasar el fondo del caldero y deja evaporar el alcohol por 2 minutos.",
+      "Añade la cebolla roja y la pasta de tomate diluida en 1 taza de agua tibia.",
+      "Tapa y cocina a fuego bajo durante 60-70 minutos, agregando chorritos de agua tibia si se seca, hasta que la carne esté tiernísima. Sirve con tostones o moro de guandules."
+    ]
+  },
+  {
+    "id": "receta-5",
+    "titulo": "Asopao de Pollo Campesino",
+    "categoria": "sopas",
+    "categoriaLabel": "Sopas & Platos Fuertes",
+    "tiempoMinutos": 50,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1569058242252-623df46b5025?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido Baldom & Alcaparrado",
+    "descripcion": "El plato nocturno reconfortante de la lluvia y las parrandas familiares dominicanas: arroz caldoso aromático con pollo criollo, vegetales, aceitunas, alcaparras y un toque cítrico de naranja agria.",
+    "timerDesc": "Hervido caldoso hasta grano suave pero entero",
+    "consejo": "El asopao debe servirse de inmediato. Si reposa mucho tiempo el arroz absorberá todo el caldo y se convertirá en locrio; mantén siempre caldo caliente a mano.",
+    "ingredientesBase": [
+      {
+        "nombre": "Pollo cortado en presas pequeñas",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Arroz blanco grano largo",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Alcaparrado Baldom (aceitunas y alcaparras)",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Auyama tierna cortada en cubitos pequeños",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Caldo de pollo o agua tibia",
+        "cantidad": 6,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Cilantro ancho y cilantrico picado",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      }
+    ],
+    "pasos": [
+      "Marina el pollo con 2 cucharadas de Sazón Ranchero Líquido Baldom.",
+      "Dora el pollo en un caldero hondo con una cucharada de aceite caliente.",
+      "Agrega la pasta de tomate Baldom, el alcaparrado, los cubitos de auyama y sofríe por 2 minutos.",
+      "Vierte el arroz y el caldo caliente; remueve bien para despegar los sabores del fondo.",
+      "Cocina a fuego medio semi-tapado durante 25 minutos, removiendo ocasionalmente hasta que el grano esté tierno y la auyama espese el caldo.",
+      "Rectifica con un toque de Sazón Ranchero y sirve caliente en tazón con tostones y aguacate."
+    ]
+  },
+  {
+    "id": "receta-6",
+    "titulo": "Locrio de Arenque con Aguacate",
+    "categoria": "arroces",
+    "categoriaLabel": "Arroces & Moros",
+    "tiempoMinutos": 45,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido & Orégano Molido Baldom",
+    "descripcion": "Plato criollo humilde y cargado de sabor: arenque ahumado desalado, sofrito con cebolla roja, orégano Baldom, ají dulce y arroz amarillo con concón tostado.",
+    "timerDesc": "Desalado en agua tibia y 20 min tapado de cocción",
+    "consejo": "Hierve el arenque durante 5 minutos para eliminar el exceso de sal antes de desmenuzarlo. No agregues sal adicional a la receta; el arenque aporta todo el sabor.",
+    "ingredientesBase": [
+      {
+        "nombre": "Arenque ahumado sin espinas desmenuzado",
+        "cantidad": 0.75,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Arroz blanco",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Cebolla roja cortada en tiras finas",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Ají cubanela picado",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Aguacates dominicanos maduros",
+        "cantidad": 2,
+        "unidad": "unidades"
+      }
+    ],
+    "pasos": [
+      "Hierve el arenque 5 minutos, escurre, retira la piel y desmenuza con cuidado retirando espinas.",
+      "En un caldero calienta aceite vegetal y sofríe la cebolla, el ají cubanela y la pasta de tomate Baldom.",
+      "Incorpora el arenque desmenuzado, el Sazón Ranchero y el orégano molido.",
+      "Agrega el agua (proporción 1 a 1.25 respecto al arroz) y lleva a hervor.",
+      "Echa el arroz lavado, mezcla y cocina destapado a fuego medio hasta que seque el líquido.",
+      "Tapa a fuego lento durante 20 minutos. Sirve acompañado de rodajas de aguacate criollo."
+    ]
+  },
+  {
+    "id": "receta-7",
+    "titulo": "Rabo Encendido Criollo",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 90,
+    "dificultad": "Avanzada",
+    "imagen": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido con Ajo & Pasta de Tomate Baldom",
+    "descripcion": "Guiso espeso y gelatinoso de rabo de res cocido hasta deshacerse en la boca, bañado en una salsa intensa con un toque de ají picante criollo y vino tinto.",
+    "timerDesc": "Cocción lenta a fuego mínimo para gelatinizar el colágeno",
+    "consejo": "Dora el rabo muy bien en su propia grasa antes de agregar el líquido. El colágeno natural del hueso le dará a la salsa una textura aterciopelada insuperable.",
+    "ingredientesBase": [
+      {
+        "nombre": "Rabo de res cortado en ruedas gruesas",
+        "cantidad": 2.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero con Ajo Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Vino tinto de cocina",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Ají chirel o picante criollo machacado",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Zanahorias medianas en ruedas",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Cebolla roja y pimiento morrón",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      }
+    ],
+    "pasos": [
+      "Sazona las ruedas de rabo con Sazón Ranchero con Ajo Baldom y orégano molido.",
+      "En olla pesada dora el rabo a fuego alto hasta que tome color castaño oscuro.",
+      "Añade la cebolla, el pimiento, la pasta de tomate y el vino tinto, cocinando por 3 minutos.",
+      "Agrega agua caliente hasta cubrir la carne y el ají picante criollo.",
+      "Tapa y cocina a fuego bajo durante 1 hora y media (o 45 min en olla a presión) hasta que la carne se desprenda con facilidad.",
+      "Añade las zanahorias en los últimos 15 minutos de cocción para que queden tiernas pero firmes. Sirve con moro o arroz blanco."
+    ]
+  },
+  {
+    "id": "receta-8",
+    "titulo": "Mondongo Cibaeño al Caldero",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 85,
+    "dificultad": "Avanzada",
+    "imagen": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Naranja Agria",
+    "descripcion": "El guisado popular de fin de semana en fondas y paradas de carretera: panza de res tierna, cocida con auyama, papas, naranja agria, cilantro y el toque Baldom.",
+    "timerDesc": "Ablandado inicial y 30 min de guisado en caldero",
+    "consejo": "Lavar la panza con sal en grano y naranja agria, y hervirla primero con cáscara de naranja antes de guisar garantiza un mondongo de sabor limpio y apetecible.",
+    "ingredientesBase": [
+      {
+        "nombre": "Mondongo (panza de res) limpio y picado",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Auyama criolla en cubos",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Papas peladas en cubos",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Naranja agria criolla (jugo)",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Recao verde fresco picado",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      }
+    ],
+    "pasos": [
+      "Hierve el mondongo previamente lavado en olla a presión con agua y ajo por 45 minutos hasta ablandar.",
+      "En un caldero calienta aceite y sofríe la pasta de tomate Baldom con el Sazón Ranchero y el ajo.",
+      "Añade el mondongo escurrido, la auyama y las papas.",
+      "Agrega 2 tazas del caldo de cocción colado y cocina a fuego medio durante 25 minutos.",
+      "Cuando la auyama espese el caldo y las papas estén tiernas, vierte el jugo de naranja agria y el recao fresco.",
+      "Cocina 5 minutos adicionales y sirve con tostones recién fritos o arroz blanco."
+    ]
+  },
+  {
+    "id": "receta-9",
+    "titulo": "Berenjenas Guisadas con Huevo al Estilo Criollo",
+    "categoria": "vegetales",
+    "categoriaLabel": "Vegetales & Acompañamientos",
+    "tiempoMinutos": 30,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón en Polvo Baldom & Pasta de Tomate",
+    "descripcion": "El almuerzo vegetariano por excelencia de los hogares dominicanos: berenjenas peladas y sofritas, guisadas con tomates, cebolla, sazón Baldom y huevos cuajados sobre el guiso.",
+    "timerDesc": "Guisado suave hasta tiernas y cuajado del huevo",
+    "consejo": "Pela y remoja las berenjenas en agua con sal por 10 minutos para retirar cualquier amargor residual. Escurre bien antes de llevar al caldero.",
+    "ingredientesBase": [
+      {
+        "nombre": "Berenjenas medianas peladas y troceadas",
+        "cantidad": 3,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Huevos criollos frescos",
+        "cantidad": 3,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Sazón en Polvo Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Cebolla roja picadita",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Ají cubanela picado",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Cilantrico fresco",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Sofríe la cebolla y el ají cubanela en el aceite caliente durante 2 minutos.",
+      "Añade la pasta de tomate Baldom y el Sazón en Polvo Baldom, mezclando bien.",
+      "Incorpora las berenjenas escurridas y 1/4 taza de agua tibia.",
+      "Tapa y cocina a fuego medio-bajo durante 15 minutos removiendo hasta que las berenjenas estén suaves y melosas.",
+      "Haz tres huecos en el guiso con una cuchara y casca los huevos directamente en cada espacio.",
+      "Tapa por 5 minutos más hasta que la clara cuaje y la yema quede tierna. Sirve con arroz blanco y tostones."
+    ]
+  },
+  {
+    "id": "receta-10",
+    "titulo": "Pastelón de Plátano Maduro con Carne Molida",
+    "categoria": "vegetales",
+    "categoriaLabel": "Vegetales & Acompañamientos",
+    "tiempoMinutos": 55,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido Baldom & Pasta de Tomate",
+    "descripcion": "El contraste dulce y salado más amado de la cocina criolla: capas de plátano maduro machacado con mantequilla, carne de res molida jugosa sazonada con Ranchero y queso gratinado.",
+    "timerDesc": "Hervido de plátanos y 25 min de horneado",
+    "consejo": "Usa plátanos con la cáscara bien pecosa o casi negra; mientras más maduros, más dulce y suave será el puré del pastelón, creando el contraste perfecto con la carne.",
+    "ingredientesBase": [
+      {
+        "nombre": "Plátanos maduros grandes",
+        "cantidad": 5,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Carne molida de res magra",
+        "cantidad": 1.25,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Mantequilla criolla",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Queso cheddar o mozzarella rallado",
+        "cantidad": 1.5,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Cebolla y pimientos picados",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Huevo batido para ligar",
+        "cantidad": 1,
+        "unidad": "unidad"
+      }
+    ],
+    "pasos": [
+      "Hierve los plátanos maduros en agua con sal hasta que estén completamente tiernos. Escurre y májalos con la mantequilla hasta formar un puré suave.",
+      "En una sartén calienta una cucharada de aceite y cocina la carne molida con el Sazón Ranchero Líquido Baldom, pasta de tomate, cebolla y pimientos por 12 minutos hasta que quede jugosa.",
+      "En un pyrex o molde engrasado, coloca una capa base con la mitad del puré de maduro.",
+      "Agrega el relleno de carne molida sazonada y espolvorea un poco de queso.",
+      "Cubre con el resto del puré de plátano maduro, pincela con el huevo batido y cubre con abundante queso rallado.",
+      "Hornea a 180°C (350°F) durante 20-25 minutos hasta que el queso esté burbujeante y dorado. Deja reposar 10 minutos antes de cortar."
+    ]
+  },
+  {
+    "id": "receta-11",
+    "titulo": "Habichuelas Rojas Guisadas de 'La Bandera'",
+    "categoria": "vegetales",
+    "categoriaLabel": "Vegetales & Acompañamientos",
+    "tiempoMinutos": 35,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero con Ajo & Orégano Baldom",
+    "descripcion": "El corazón del almuerzo nacional dominicano: habichuelas rojas tiernas guisadas con auyama espesante, sofrito criollo, cilantro y el toque insustituible de Baldom.",
+    "timerDesc": "Espesado a fuego medio con auyama majada",
+    "consejo": "Maja 3 o 4 trozos de auyama cocida contra la orilla del caldero para darle a la salsa ese cuerpo cremoso y color anaranjado característico del almuerzo dominicano.",
+    "ingredientesBase": [
+      {
+        "nombre": "Habichuelas rojas ablandadas con su caldo",
+        "cantidad": 2,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Sazón Ranchero con Ajo Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Auyama tierna cortada en dados",
+        "cantidad": 0.5,
+        "unidad": "libra"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Cebolla roja y ají cubanela",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Cilantrico y cilantro ancho picados",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      }
+    ],
+    "pasos": [
+      "Calienta el aceite en un caldero mediano y sofríe la cebolla, el ají cubanela y la pasta de tomate por 1 minuto.",
+      "Añade el Sazón Ranchero con Ajo Baldom y el orégano molido.",
+      "Vierte las habichuelas rojas con su caldo y los dados de auyama.",
+      "Cocina a fuego medio durante 15-20 minutos hasta que la auyama esté completamente blanda.",
+      "Maja algunos trozos de auyama para espesar la salsa hasta que tome textura aterciopelada.",
+      "Añade el cilantrico fresco, deja hervir 2 minutos más y sirve con arroz blanco y carne guisada."
+    ]
+  },
+  {
+    "id": "receta-12",
+    "titulo": "Pescado Frito al Estilo Boca Chica",
+    "categoria": "mar",
+    "categoriaLabel": "Platos del Mar & Tradición",
+    "tiempoMinutos": 30,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón en Polvo Baldom & Orégano Molido",
+    "descripcion": "El clásico caribeño de playa dominicana: chillo o mero entero sazonado con ajo, orégano Baldom y limón, enharinado ligeramente y frito hasta quedar crocante por fuera y jugoso por dentro.",
+    "timerDesc": "Fritura profunda en paila caliente",
+    "consejo": "Hazle cortes diagonales en ambos costados para que el sazón penetre hasta la espina y se cocine parejo por dentro. Pásalo por una capa finísima de harina para lograr una piel ultra crujiente.",
+    "ingredientesBase": [
+      {
+        "nombre": "Chillo entero fresco limpio y con cortes",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Sazón en Polvo Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Limones persas (jugo)",
+        "cantidad": 3,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Harina de trigo para rebozar ligeramente",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Aceite para freír",
+        "cantidad": 3,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Plátanos verdes para tostones",
+        "cantidad": 2,
+        "unidad": "unidades"
+      }
+    ],
+    "pasos": [
+      "Lava los pescados con agua y limón. Seca con papel toalla.",
+      "Frota por dentro y por fuera con el ajo en pasta Baldom, el Sazón en Polvo Baldom y el orégano molido. Deja marinar 15 minutos.",
+      "Pasa cada pescado por la harina sacudiendo cualquier exceso.",
+      "Calienta abundante aceite en una paila o sartén honda a 175°C.",
+      "Fríe cada pescado de 7 a 9 minutos por lado hasta que esté bien dorado y crujiente.",
+      "Escurre sobre papel absorbente y sirve caliente con tostones crujientes y rodajas de limón fresco."
+    ]
+  },
+  {
+    "id": "receta-13",
+    "titulo": "Pescado al Coco al Estilo Samaná",
+    "categoria": "mar",
+    "categoriaLabel": "Platos del Mar & Tradición",
+    "tiempoMinutos": 35,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Pasta de Tomate Baldom",
+    "descripcion": "El icono de la península de Samaná: postas de pescado fresco guisadas en una salsa espesa de leche de coco natural, pimientos morrones de colores, cebolla y sazón Baldom.",
+    "timerDesc": "Guisado suave para no romper el pescado",
+    "consejo": "No dejes hervir la leche de coco a fuego excesivamente alto para que no se separe el aceite. Agrega el pescado cuando la salsa ya haya reducido.",
+    "ingredientesBase": [
+      {
+        "nombre": "Postas de mero o chillo fresco",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Leche de coco cremosa natural",
+        "cantidad": 1.5,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Pimiento morrón rojo y verde en tiritas",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Cebolla blanca en julianas",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Cilantrico fresco picadito",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Marina las postas de pescado con 1 cucharada de Sazón Ranchero Baldom por 10 minutos.",
+      "En un sartén amplio dora ligeramente las postas por 2 minutos por lado con una cucharada de aceite y reserva.",
+      "En la misma sartén sofríe el ajo en pasta Baldom, la cebolla, los pimientos y la pasta de tomate por 2 minutos.",
+      "Vierte la leche de coco y la cucharada restante de Sazón Ranchero; reduce a fuego medio por 5 minutos.",
+      "Reincorpora las postas de pescado y baña con la salsa de coco con cuchara.",
+      "Tapa y cocina a fuego suave por 6-8 minutos hasta que el pescado esté tierno. Decora con cilantrico y sirve con moro de guandules."
+    ]
+  },
+  {
+    "id": "receta-14",
+    "titulo": "Costillitas de Cerdo Guisadas con Melaza y Sazón",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 50,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Líquido Baldom & Orégano",
+    "descripcion": "Costillitas de cerdo suaves y brillantes, doradas al caldero con un toque de melaza o azúcar negra y bañadas en un sofrito espeso de cebolla, ajo y orégano Baldom.",
+    "timerDesc": "Dorado inicial y 30 min de guisado suave",
+    "consejo": "Asegúrate de dorar las costillitas en tandas si tu caldero es pequeño; si las amontonas soltarán agua y se sancochrán en vez de dorarse.",
+    "ingredientesBase": [
+      {
+        "nombre": "Costillitas de cerdo en trocitos pequeños",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Azúcar morena para color",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Cebolla roja picada",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Ají cubanela",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Naranja agria (jugo)",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Marina las costillitas con Sazón Ranchero Líquido Baldom, orégano y jugo de naranja agria.",
+      "Dora en caldero con el azúcar caramelizada en el aceite hasta que tomen color caoba brillante.",
+      "Agrega media taza de agua, tapa y cocina 20 minutos a fuego medio hasta que ablanden.",
+      "Añade la cebolla, el ají y la pasta de tomate Baldom disuelta en 1/2 taza de agua tibia.",
+      "Destapa y cocina 10 minutos a fuego suave hasta que la salsa espese y caramelice las costillitas.",
+      "Sirve sobre yuca hervida o con arroz y habichuelas."
+    ]
+  },
+  {
+    "id": "receta-15",
+    "titulo": "Chicharrón de Pollo Criollo con Tostones",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 35,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón en Polvo Baldom & Orégano Molido",
+    "descripcion": "El frito más solicitado de los picapollos y paradas criollas: trocitos de pollo marinados con orégano, ajo y sazón Baldom, pasados por harina y fritos crocantes.",
+    "timerDesc": "Fritura a fuego medio-alto por tandas",
+    "consejo": "Corta el pollo con todo y hueso en trozos pequeños para que el calor cocine rápidamente la carne sin quemar el rebozado exterior.",
+    "ingredientesBase": [
+      {
+        "nombre": "Pollo cortado en bocados pequeños con hueso",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón en Polvo Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Limón agrio (jugo)",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Harina de trigo común",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Fécula de maíz (maicena)",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Aceite para freír",
+        "cantidad": 3,
+        "unidad": "tazas"
+      }
+    ],
+    "pasos": [
+      "Marina los trozos de pollo con el jugo de limón, el ajo en pasta Baldom, el Sazón en Polvo y el orégano.",
+      "Mezcla la harina con la maicena (esto le da el crujiente adicional).",
+      "Pasa cada trozo de pollo por la harina sacudiendo bien.",
+      "Calienta el aceite en una paila y fríe por tandas durante 8-10 minutos hasta que estén bien dorados y crujientes.",
+      "Escurre en rejilla y sirve de inmediato con tostones fritos y mayonesa con kétchup."
+    ]
+  },
+  {
+    "id": "receta-16",
+    "titulo": "Camarones al Ajillo Criollo con Tostones",
+    "categoria": "mar",
+    "categoriaLabel": "Platos del Mar & Tradición",
+    "tiempoMinutos": 20,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1559742811-822863643038?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Ajo en Pasta Baldom & Orégano Molido",
+    "descripcion": "Camarones caribeños salteados en abundante ajo en pasta Baldom, aceite de oliva, orégano criollo, un chorrito de vino blanco y perejil fresco.",
+    "timerDesc": "Cocción ultrarrápida para mantener textura jugosa",
+    "consejo": "No cocines los camarones por más de 3 o 4 minutos; en cuanto cambien a color rosado retíralos del fuego para que se mantengan tiernos y no gomosos.",
+    "ingredientesBase": [
+      {
+        "nombre": "Camarones limpios y desvenados",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Aceite de oliva o vegetal",
+        "cantidad": 0.25,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Vino blanco seco",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Jugo de limón fresco",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Perejil o cilantrico fresco picado",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Sazón en Polvo Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      }
+    ],
+    "pasos": [
+      "Seca los camarones y sazona ligeramente con Sazón en Polvo Baldom y orégano.",
+      "En una sartén a fuego medio calienta el aceite y sofríe el ajo en pasta Baldom por 1 minuto cuidando que no se dore en exceso.",
+      "Sube el fuego a alto y añade los camarones en una sola capa.",
+      "Saltea durante 2 minutos hasta que tomen color rosado.",
+      "Agrega el vino blanco y el jugo de limón; deja hervir por 1 minuto para que la salsa emulsione con los jugos.",
+      "Espolvorea con perejil fresco y sirve inmediatamente con tostones calientes."
+    ]
+  },
+  {
+    "id": "receta-17",
+    "titulo": "Sopa de Pollo Criolla con Fideos y Auyama",
+    "categoria": "sopas",
+    "categoriaLabel": "Sopas & Platos Fuertes",
+    "tiempoMinutos": 45,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Ajo Baldom",
+    "descripcion": "El remedio casero de toda madre dominicana para el resfriado o el cansancio: pollo criollo hervido con verduras frescas, fideos, auyama y el reconfortante sabor Baldom.",
+    "timerDesc": "Cocción suave del pollo y 8 min para los fideos",
+    "consejo": "Usa pollo con hueso para aportar colágeno y sabor profundo al caldo. Agrega los fideos en los últimos minutos para que no se sobrecocinen.",
+    "ingredientesBase": [
+      {
+        "nombre": "Pollo fresco en presas",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Fideos tipo cabello de ángel o sopa",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Auyama en trozos",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Papas y zanahorias en dados",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Agua purificada",
+        "cantidad": 6,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Recao verde fresco atado",
+        "cantidad": 1,
+        "unidad": "ramillete"
+      },
+      {
+        "nombre": "Limón agrio para servir",
+        "cantidad": 1,
+        "unidad": "unidad"
+      }
+    ],
+    "pasos": [
+      "Sazona el pollo con 1.5 cucharadas de Sazón Ranchero Baldom.",
+      "En una olla dora el pollo 3 minutos y luego cubre con el agua y el ramillete de recao.",
+      "Cocina por 20 minutos a fuego medio hasta que el caldo tome sustancia.",
+      "Agrega la auyama, papas y zanahorias; cocina 12 minutos hasta que estén tiernas.",
+      "Añade los fideos y cocina durante 6-8 minutos adicionales.",
+      "Retira el ramillete de recao y sirve caliente con un toque de limón fresco."
+    ]
+  },
+  {
+    "id": "receta-18",
+    "titulo": "Bistec Encebollado a la Criolla",
+    "categoria": "guisos",
+    "categoriaLabel": "Guisos & Carnes",
+    "tiempoMinutos": 30,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero con Ajo & Orégano Baldom",
+    "descripcion": "Bistec de res fino y jugoso, marinado con Sazón Ranchero y orégano, dorado al caldero y coronado con abundantes aros de cebolla roja encurtida en vinagre.",
+    "timerDesc": "Sellado rápido y salteado de cebollas",
+    "consejo": "Macerar la cebolla roja con una cucharada de vinagre y orégano mientras cocinas la carne suaviza su sabor y le da un tono fucsia vibrante.",
+    "ingredientesBase": [
+      {
+        "nombre": "Bistec de res en filetes finos",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero con Ajo Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Cebollas rojas grandes cortadas en aros",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Vinagre blanco o de manzana",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pimiento morrón en tiras",
+        "cantidad": 0.5,
+        "unidad": "unidad"
+      }
+    ],
+    "pasos": [
+      "Marina los bistecs con Sazón Ranchero con Ajo Baldom y orégano molido.",
+      "En un tazón mezcla los aros de cebolla con el vinagre y reserva.",
+      "En un caldero calienta el aceite y sella los bistecs a fuego alto durante 3 minutos por lado.",
+      "Baja el fuego a medio, agrega 1/4 taza de agua tibia y cocina tapado por 5 minutos.",
+      "Vierte las cebollas maceradas con su vinagre y los pimientos sobre la carne.",
+      "Tapa por 3 minutos hasta que las cebollas estén transparentes pero crujientes. Sirve con moro o fritos verdes."
+    ]
+  },
+  {
+    "id": "receta-19",
+    "titulo": "Moro de Habichuelas Negras al Estilo Cibao",
+    "categoria": "arroces",
+    "categoriaLabel": "Arroces & Moros",
+    "tiempoMinutos": 45,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero con Orégano & Ajo Baldom",
+    "descripcion": "Arroz oscuro brillante sazonado con habichuelas negras, pimientos, cebolla y el toque inconfundible de orégano poleo Baldom, con su concón negro crujiente.",
+    "timerDesc": "Secado y 20 min tapado a fuego mínimo",
+    "consejo": "Usa el caldo negro de las habichuelas como líquido de cocción del arroz para lograr ese color oscuro homogéneo y sabor profundo.",
+    "ingredientesBase": [
+      {
+        "nombre": "Arroz blanco selecto",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Habichuelas negras cocidas con su caldo",
+        "cantidad": 1.5,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Sazón Ranchero con Orégano Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Ají cubanela picado",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Calienta el aceite en un caldero y sofríe el ajo en pasta Baldom con el ají y la pasta de tomate.",
+      "Añade las habichuelas negras escurridas y el Sazón Ranchero con Orégano Baldom, salteando por 2 minutos.",
+      "Mide 2.5 tazas del caldo de las habichuelas negras y vierte en el caldero; lleva a hervor.",
+      "Echa el arroz lavado, mezcla bien y cocina destapado hasta que consuma el líquido.",
+      "Tapa y cocina a fuego muy bajo durante 20 minutos.",
+      "Remueve y sirve con carne de cerdo guisada o pollo asado."
+    ]
+  },
+  {
+    "id": "receta-20",
+    "titulo": "Yuca al Mojo de Ajo y Cebolla Criolla",
+    "categoria": "vegetales",
+    "categoriaLabel": "Vegetales & Acompañamientos",
+    "tiempoMinutos": 25,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Ajo en Pasta Baldom & Orégano Molido",
+    "descripcion": "Yuca dominicana suavecita como mantequilla, bañada con un mojo caliente de cebolla roja rehogada en aceite tibio, ajo en pasta Baldom, orégano y jugo de naranja agria.",
+    "timerDesc": "Hervido de yuca y salteado del mojo",
+    "consejo": "Para que la yuca ablande perfecta, córtale una 'cruz' en los extremos antes de hervir y añade un vaso de agua fría cuando rompa el primer hervor ('asustar la yuca').",
+    "ingredientesBase": [
+      {
+        "nombre": "Yuca fresca pelada y troceada",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 0.5,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Cebolla roja grande cortada en plumillas",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Aceite de maíz o vegetal",
+        "cantidad": 0.3,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Jugo de naranja agria o vinagre",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Sal para el agua de hervir",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      }
+    ],
+    "pasos": [
+      "Hierve la yuca en abundante agua con sal durante 20 minutos hasta que abra y esté blanda como mantequilla. Escurre y reserva caliente.",
+      "En una sartén calienta el aceite a fuego medio y agrega el ajo en pasta Baldom removiendo 30 segundos sin que queme.",
+      "Añade la cebolla roja y el orégano molido Baldom, salteando hasta que la cebolla esté tierna y brillante.",
+      "Retira del fuego y vierte inmediatamente el jugo de naranja agria.",
+      "Vierte el mojo caliente con todas sus cebollas sobre los trozos de yuca tibia y sirve con chicharrón, salami o carne frita."
+    ]
+  },
+  {
+    "id": "receta-21",
+    "titulo": "Asopao de Mariscos al Estilo Costero",
+    "categoria": "mar",
+    "categoriaLabel": "Platos del Mar & Tradición",
+    "tiempoMinutos": 45,
+    "dificultad": "Intermedia",
+    "imagen": "https://images.unsplash.com/photo-1559742811-822863643038?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Pasta de Tomate Baldom",
+    "descripcion": "Arroz caldoso suculento repleto de camarones, calamares, pescado y almejas, cocinados con sofrito Baldom, alcaparrado y un toque cítrico.",
+    "timerDesc": "Cocción del arroz y adición de mariscos al final",
+    "consejo": "Añade los mariscos en los últimos 7 minutos de cocción del arroz para que no se sobrecocinen y mantengan su jugo intacto en el caldo.",
+    "ingredientesBase": [
+      {
+        "nombre": "Mariscos mixtos (camarones, calamares, trozos de pescado)",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Arroz blanco grano largo",
+        "cantidad": 1,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Alcaparrado Baldom",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Caldo de pescado o agua caliente",
+        "cantidad": 5.5,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Ají cubanela y cebolla picados",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Cilantrico fresco",
+        "cantidad": 0.25,
+        "unidad": "taza"
+      }
+    ],
+    "pasos": [
+      "Sofríe en caldero hondo la cebolla, ají, pasta de tomate Baldom y el alcaparrado por 2 minutos.",
+      "Añade el arroz y sofríe 1 minuto para sellar el grano.",
+      "Vierte el caldo caliente y el Sazón Ranchero Líquido Baldom. Cocina semi-tapado durante 18 minutos.",
+      "Incorpora los mariscos mixtos y mezcla suavemente.",
+      "Cocina durante 6-7 minutos hasta que los camarones tomen color rosado y el arroz esté suave.",
+      "Apaga el fuego, espolvorea cilantrico y sirve de inmediato con tostones y rodajas de limón."
+    ]
+  },
+  {
+    "id": "receta-22",
+    "titulo": "Sancocho Prieto Tradicional Campesino",
+    "categoria": "sopas",
+    "categoriaLabel": "Sopas & Platos Fuertes",
+    "tiempoMinutos": 85,
+    "dificultad": "Avanzada",
+    "imagen": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Orégano Molido Baldom & Sazón Ranchero con Ajo",
+    "descripcion": "Variedad oscura tradicional del Cibao y la cordillera: elaborado con plátano verde rallado, carne de res, cerdo y chivo, con caldo espeso y tostado con azúcar quemada y orégano Baldom.",
+    "timerDesc": "Guisado largo y espesado natural",
+    "consejo": "Rallar un plátano verde en el caldo hirviendo le da el espesor característico del sancocho prieto montañés sin alterar el sabor de las carnes.",
+    "ingredientesBase": [
+      {
+        "nombre": "Carnes mixtas (res, cerdo, chivo en trozos)",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero con Ajo Baldom",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Orégano Molido Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Plátano verde rallado",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Víveres campesinos (yautía, ñame, plátano)",
+        "cantidad": 2,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Naranja agria criolla (jugo)",
+        "cantidad": 3,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Atado de recao silvestre",
+        "cantidad": 1,
+        "unidad": "ramillete"
+      }
+    ],
+    "pasos": [
+      "Marina las carnes con Sazón Ranchero con Ajo Baldom y orégano molido.",
+      "Dora las carnes en caldero grande hasta lograr un color caoba oscuro.",
+      "Agrega 2.5 litros de agua y cocina las carnes 40 minutos.",
+      "Añade los víveres picados y el plátano rallado para darle color oscuro y cuerpo espeso.",
+      "Cocina a fuego medio destapado hasta que los víveres ablanden.",
+      "Finaliza con naranja agria y cilantrico; sirve con aguacate y arroz blanco."
+    ]
+  },
+  {
+    "id": "receta-23",
+    "titulo": "Locrio de Pollo Criollo al Estilo Fonda",
+    "categoria": "arroces",
+    "categoriaLabel": "Arroces & Moros",
+    "tiempoMinutos": 45,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero Tradicional & Pasta de Tomate Baldom",
+    "descripcion": "El almuerzo popular más rendidor de la cocina de barrio: arroz amarillo graneado cocinado en el mismo caldero donde se selló el pollo con sazón Ranchero.",
+    "timerDesc": "Sellado del pollo, secado de arroz y 20 min tapado",
+    "consejo": "Para que el arroz no quede amogollado (masoso), mantén la proporción de 1 taza de arroz por 1.25 tazas de líquido incluyendo los jugos del pollo.",
+    "ingredientesBase": [
+      {
+        "nombre": "Pollo fresco en presas pequeñas",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Arroz blanco selecto",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Sazón Ranchero Líquido Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Pasta de Tomate Baldom",
+        "cantidad": 1.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Azúcar para color",
+        "cantidad": 1,
+        "unidad": "cucharadita"
+      },
+      {
+        "nombre": "Cebolla y pimientos en cubos",
+        "cantidad": 0.5,
+        "unidad": "taza"
+      },
+      {
+        "nombre": "Aceite vegetal",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Marina el pollo con Sazón Ranchero Líquido Baldom por 10 minutos.",
+      "Dora en aceite con azúcar hasta que tome color ámbar.",
+      "Agrega la pasta de tomate Baldom, cebolla y pimientos; sofríe 2 minutos.",
+      "Vierte 3 tazas de agua caliente y deja hervir 5 minutos.",
+      "Añade el arroz lavado y cocina destapado a fuego medio hasta que seque.",
+      "Tapa y cocina a fuego muy bajo 20 minutos. Sirve con ensalada verde o tostones."
+    ]
+  },
+  {
+    "id": "receta-24",
+    "titulo": "Caldo de Res con Auyama y Mazorca Tostada",
+    "categoria": "sopas",
+    "categoriaLabel": "Sopas & Platos Fuertes",
+    "tiempoMinutos": 60,
+    "dificultad": "Fácil",
+    "imagen": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "productoClave": "Sazón Ranchero con Orégano & Ajo en Pasta Baldom",
+    "descripcion": "Sopa reconfortante de pecho o rabo de res con trozos generosos de auyama criolla dulce, mazorcas de maíz tierno, recao fresco y el toque balanceado de condimentos Baldom.",
+    "timerDesc": "Cocción suave hasta que la carne esté blanda",
+    "consejo": "Tostar ligeramente las ruedas de mazorca en una sartén antes de echarlas al caldo potencia su dulzor natural y aporta un aroma ahumado campesino.",
+    "ingredientesBase": [
+      {
+        "nombre": "Carne de res para sopa (pecho o lagarto con hueso)",
+        "cantidad": 1.5,
+        "unidad": "libras"
+      },
+      {
+        "nombre": "Mazorcas de maíz tierno cortadas en ruedas",
+        "cantidad": 2,
+        "unidad": "unidades"
+      },
+      {
+        "nombre": "Auyama criolla en cubos grandes",
+        "cantidad": 1,
+        "unidad": "libra"
+      },
+      {
+        "nombre": "Sazón Ranchero con Orégano Baldom",
+        "cantidad": 2.5,
+        "unidad": "cucharadas"
+      },
+      {
+        "nombre": "Ajo en pasta Baldom",
+        "cantidad": 1,
+        "unidad": "cucharada"
+      },
+      {
+        "nombre": "Plátano verde en ruedas",
+        "cantidad": 1,
+        "unidad": "unidad"
+      },
+      {
+        "nombre": "Agua purificada",
+        "cantidad": 8,
+        "unidad": "tazas"
+      },
+      {
+        "nombre": "Cilantrico y naranja agria",
+        "cantidad": 2,
+        "unidad": "cucharadas"
+      }
+    ],
+    "pasos": [
+      "Marina la carne de res con Sazón Ranchero y ajo en pasta Baldom.",
+      "En una olla dora la carne 3 minutos y luego cubre con el agua.",
+      "Cocina a fuego medio-alto por 35 minutos hasta que la carne comience a suavizar.",
+      "Añade las mazorcas tostadas, el plátano verde y la auyama.",
+      "Hierve por 20 minutos hasta que la auyama le dé color dorado al caldo.",
+      "Añade un chorrito de naranja agria y cilantrico fresco. Sirve con arroz blanco y aguacate."
+    ]
+  }
+]
